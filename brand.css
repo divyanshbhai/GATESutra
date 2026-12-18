@@ -1,0 +1,22 @@
+:root{
+  --paper:#f5f1e9;
+  --paper-deep:#eee8dc;
+  --white:#fffdf9;
+  --ink:#202a38;
+  --navy:#132a49;
+  --navy-soft:#25415f;
+  --red:#b52c36;
+  --red-dark:#96242e;
+  --muted:#74736f;
+  --line:#ded8cd;
+  --gold:#c9a66a;
+  --font-body:'DM Sans',Arial,sans-serif;
+  --font-display:'Playfair Display',Georgia,serif;
+  --content-width:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+::selection{background:var(--navy);color:var(--white)}

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e9">
+  <meta name="description" content="Visual notes, compact revision sheets and focused practice resources for GATE Computer Science aspirants.">
+  <title>GATE Sutra — Make Every Revision Count</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="brand.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span> Independent study resources for GATE CSE aspirants <span class="announcement-sep">✳</span> Thoughtfully made. Fairly priced.</div>
+
+  <header class="site-header" id="top">
+    <div class="nav-wrap container">
+      <a class="brand" href="#top" aria-label="GATE Sutra home">
+        <img src="assets/emblem.png" alt="" class="brand-mark">
+        <span class="brand-name"><strong>GATE</strong><em>Sutra</em></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#resources">Resources</a>
+        <a href="#free">Free Library</a>
+        <a href="#approach">Our Approach</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+      <a class="nav-cta" href="#resources">Explore resources <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE GATE CSE STUDY DESK</div>
+        <h1>Make every<br>revision <span>count.</span></h1>
+        <p class="hero-lede">Clear concepts. Visual explanations. Focused practice. Study resources designed to help you revise smarter for GATE Computer Science.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#resources">Explore study resources <span>↗</span></a>
+          <a class="text-link" href="#free">Start with free resources <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-rule"></span><span>Built around concepts, common mistakes and exam-focused revision.</span></div>
+      </div>
+
+      <div class="hero-art" aria-label="Preview of GATE Sutra study material">
+        <div class="art-stamp">THE<br>REVISION<br>EDIT</div>
+        <div class="paper paper-back"><span class="paper-kicker">GATE CSE · QUICK NOTES</span><div class="paper-scribble"></div><div class="paper-scribble short"></div><div class="paper-scribble"></div><div class="paper-scribble medium"></div><div class="paper-grid"><i></i><i></i><i></i><i></i></div></div>
+        <div class="paper paper-front">
+          <div class="paper-topline"><span>GATE SUTRA</span><span>VOL. 01 / DBMS</span></div>
+          <div class="paper-number">01</div>
+          <div class="paper-label">CONCEPT NOTE</div>
+          <h2>Functional<br>Dependencies</h2>
+          <p>A visual-first guide to the ideas that matter.</p>
+          <div class="paper-diagram"><div class="diagram-node">A, B</div><div class="diagram-arrow">→</div><div class="diagram-node accent-node">C</div><div class="diagram-caption">DETERMINANT <span>DEPENDENT</span></div></div>
+          <div class="paper-footer"><span>UNDERSTAND</span><span>◆</span><span>REVISE</span><span>◆</span><span>RECALL</span></div>
+        </div>
+        <div class="art-caption"><span>01</span> STUDY MATERIAL, WITH STRUCTURE.</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Study resource features"><div class="ticker-track"><span>VISUAL NOTES</span><i>✳</i><span>CONCEPT MAPS</span><i>✳</i><span>PYQ PATTERNS</span><i>✳</i><span>EXAM TRAPS</span><i>✳</i><span>QUICK REVISION</span><i>✳</i><span>VISUAL NOTES</span><i>✳</i><span>CONCEPT MAPS</span><i>✳</i><span>PYQ PATTERNS</span><i>✳</i><span>EXAM TRAPS</span><i>✳</i></div></section>
+
+    <section class="section container" id="resources">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> THE RESOURCE LIBRARY</div><h2>Study tools for the<br><span>serious aspirant.</span></h2></div>
+        <p class="section-intro">Compact, subject-wise resources made for understanding, revision and targeted practice—not pages for the sake of pages.</p>
+      </div>
+      <div class="library-toolbar">
+        <div class="filter-list" role="group" aria-label="Filter resources by subject">
+          <button class="filter-chip active" data-filter="All">All resources</button>
+          <button class="filter-chip" data-filter="DBMS">DBMS</button>
+          <button class="filter-chip" data-filter="TOC">TOC</button>
+          <button class="filter-chip" data-filter="OS">OS</button>
+          <button class="filter-chip" data-filter="COA">COA</button>
+          <button class="filter-chip" data-filter="Digital Logic">Digital Logic</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="resource-search" type="search" placeholder="Search resources" aria-label="Search resources"></label>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <div class="catalog-footnote"><span class="catalog-index">GS / LIBRARY</span><span>New resources will be added in focused subject-wise releases.</span><span class="catalog-line"></span></div>
+    </section>
+
+    <section class="free-section" id="free">
+      <div class="container free-inner">
+        <div class="free-copy"><div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> OPEN ACCESS</div><h2>A little help<br>before the <em>big day.</em></h2><p>Start with free revision material, checklists and sample pages. Get a feel for the GATE Sutra approach before picking up a full resource.</p><a class="button button-light" href="#free-resources">Explore free library <span>↗</span></a></div>
+        <div class="free-card" id="free-resources"><div class="free-card-top"><span>COMPLIMENTARY RESOURCE / 001</span><span class="free-tag">FREE</span></div><div class="free-card-body"><div class="free-icon">✳</div><div class="free-card-kicker">GATE CSE · LAST-MILE REVISION</div><h3>The final revision<br>checklist.</h3><p>A structured checklist to help you track what to revise, practise and recheck.</p><div class="free-card-bottom"><span>PDF RESOURCE</span><span class="free-lock">RELEASING SOON</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="section container approach-section" id="approach">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> THE GATE SUTRA METHOD</div><h2>Less clutter.<br><span>More clarity.</span></h2></div><p class="section-intro">Every resource follows one consistent visual language, so you spend your time learning the subject—not decoding a new layout every time.</p></div>
+      <div class="method-grid">
+        <article class="method-card"><span class="method-no">01</span><div class="method-symbol">◎</div><h3>Understand</h3><p>Core ideas explained in a direct, structured way, with diagrams where they genuinely help.</p></article>
+        <article class="method-card"><span class="method-no">02</span><div class="method-symbol">⌘</div><h3>Connect</h3><p>Related concepts, formulas and conditions brought together into one visual reference.</p></article>
+        <article class="method-card"><span class="method-no">03</span><div class="method-symbol">↗</div><h3>Apply</h3><p>Worked examples and exam traps that show how a concept appears in problem-solving.</p></article>
+        <article class="method-card"><span class="method-no">04</span><div class="method-symbol">✓</div><h3>Revise</h3><p>Concise recaps and checklists designed to make repeat revision easier.</p></article>
+      </div>
+    </section>
+
+    <section class="quote-band"><div class="container quote-inner"><span class="quote-mark">“</span><p>Good notes don't replace hard work.<br>They make your hard work <em>count.</em></p><span class="quote-source">THE GATE SUTRA PRINCIPLE</span></div></section>
+
+    <section class="section container faq-section" id="faq">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> GOOD TO KNOW</div><h2>Questions, <span>answered.</span></h2></div><p class="section-intro">A few details about the resources and how they are intended to be used.</p></div>
+      <div class="faq-list">
+        <details><summary>Are these official GATE or IIT materials?<span>+</span></summary><p>No. GATE Sutra is an independent educational resource brand and is not affiliated with or endorsed by IITs, IISc, or the GATE organising institutes.</p></details>
+        <details><summary>Will I receive the resource immediately after purchase?<span>+</span></summary><p>Digital delivery details will be shown on each product page before launch. We will clearly state the file format, delivery method and any applicable terms.</p></details>
+        <details><summary>Are the resources suitable for beginners?<span>+</span></summary><p>Each resource will mention its intended level and prerequisites. Some are designed for concept-building; others are compact revision or practice aids.</p></details>
+        <details><summary>Can I preview a resource before buying?<span>+</span></summary><p>We plan to provide sample pages or preview material wherever possible, so you can judge the format and depth before purchasing.</p></details>
+      </div>
+    </section>
+
+    <section class="closing-cta"><div class="container closing-inner"><div><div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> YOUR NEXT REVISION STARTS HERE</div><h2>Build clarity.<br><em>One concept at a time.</em></h2></div><a class="button button-light" href="#resources">Browse the library <span>↗</span></a></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#top"><img src="assets/emblem.png" alt="" class="brand-mark"><span class="brand-name"><strong>GATE</strong><em>Sutra</em></span></a><p>Thoughtful study resources for the GATE Computer Science journey.</p><div class="footer-nav"><a href="#resources">Resources</a><a href="#free">Free library</a><a href="#approach">Our approach</a><a href="#faq">FAQs</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> GATE Sutra. All rights reserved.</span><span>Independent educational resources · India</span><span class="disclaimer">GATE is a registered examination name. GATE Sutra is not an official GATE body or IIT/IISc initiative.</span></div></footer>
+
+  <dialog class="product-dialog" id="product-dialog"><button class="dialog-close" aria-label="Close dialog">×</button><div id="dialog-content"></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
